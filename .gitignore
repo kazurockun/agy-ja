@@ -1,0 +1,28 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test, lint, and type-check caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Packaging & virtual environments
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+
+# Temporary & backup files
+*.tmp
+*.bak
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
